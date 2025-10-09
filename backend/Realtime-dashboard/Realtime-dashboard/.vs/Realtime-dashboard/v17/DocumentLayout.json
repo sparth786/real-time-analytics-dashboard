@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|c:\\users\\developer\\desktop\\realtime-dashboard\\realtime-dashboard\\services\\sensordataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|solutionrelative:services\\sensordataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|c:\\users\\developer\\desktop\\realtime-dashboard\\realtime-dashboard\\backgroundservices\\datacleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|solutionrelative:backgroundservices\\datacleanupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|c:\\users\\developer\\desktop\\realtime-dashboard\\realtime-dashboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|c:\\users\\developer\\desktop\\realtime-dashboard\\realtime-dashboard\\controllers\\sensorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|solutionrelative:controllers\\sensorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|c:\\users\\developer\\desktop\\realtime-dashboard\\realtime-dashboard\\hubs\\sensorhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|solutionrelative:hubs\\sensorhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|c:\\users\\developer\\desktop\\realtime-dashboard\\realtime-dashboard\\backgroundservices\\sensorsimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|solutionrelative:backgroundservices\\sensorsimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|c:\\users\\developer\\desktop\\realtime-dashboard\\realtime-dashboard\\dtos\\sensoralertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2550057B-0751-4F34-8ED5-0806316B03E3}|Realtime-dashboard.csproj|solutionrelative:dtos\\sensoralertdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SensorDataService.cs",
+              "DocumentMoniker": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Services\\SensorDataService.cs",
+              "RelativeDocumentMoniker": "Services\\SensorDataService.cs",
+              "ToolTip": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Services\\SensorDataService.cs",
+              "RelativeToolTip": "Services\\SensorDataService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:10:23.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SensorAlertDTO.cs",
+              "DocumentMoniker": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\DTOs\\SensorAlertDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\SensorAlertDTO.cs",
+              "ToolTip": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\DTOs\\SensorAlertDTO.cs",
+              "RelativeToolTip": "DTOs\\SensorAlertDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:48:41.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataCleanupService.cs",
+              "DocumentMoniker": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\BackgroundServices\\DataCleanupService.cs",
+              "RelativeDocumentMoniker": "BackgroundServices\\DataCleanupService.cs",
+              "ToolTip": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\BackgroundServices\\DataCleanupService.cs",
+              "RelativeToolTip": "BackgroundServices\\DataCleanupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T08:22:11.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:30:33.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SensorController.cs",
+              "DocumentMoniker": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Controllers\\SensorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SensorController.cs",
+              "ToolTip": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Controllers\\SensorController.cs",
+              "RelativeToolTip": "Controllers\\SensorController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwCgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:29:29.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SensorHub.cs",
+              "DocumentMoniker": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Hubs\\SensorHub.cs",
+              "RelativeDocumentMoniker": "Hubs\\SensorHub.cs",
+              "ToolTip": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\Hubs\\SensorHub.cs",
+              "RelativeToolTip": "Hubs\\SensorHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:28:33.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SensorSimulator.cs",
+              "DocumentMoniker": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\BackgroundServices\\SensorSimulator.cs",
+              "RelativeDocumentMoniker": "BackgroundServices\\SensorSimulator.cs",
+              "ToolTip": "C:\\Users\\developer\\Desktop\\Realtime-dashboard\\Realtime-dashboard\\BackgroundServices\\SensorSimulator.cs",
+              "RelativeToolTip": "BackgroundServices\\SensorSimulator.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T07:27:12.055Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
